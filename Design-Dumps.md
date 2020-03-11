@@ -1,5 +1,5 @@
 # Preliminary Design Ideas: 
-[Link to Handwritten-drawn design ideas](https://drive.google.com/open?id=1zw-spEye8_-Hl0BzSyXu5qJPGzcuyogm)
+[Link to hand drawn design ideas](https://drive.google.com/open?id=1zw-spEye8_-Hl0BzSyXu5qJPGzcuyogm)
 
 ## Different Plots:
 - 
