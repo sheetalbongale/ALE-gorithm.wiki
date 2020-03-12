@@ -5,4 +5,4 @@
 * [Hover Image CSS](https://www.w3schools.com/howto/howto_css_zoom_hover.asp)
 * [CarftBeer](https://www.craftbeer.com/beer-styles): Overall design of this page is great. Especially how it filters out the beer according to : COLOR (SRM), BITTERNESS (IBU), ALCOHOL (ABV)
 * [Beer Association: ](https://www.brewersassociation.org/statistics-and-data/national-beer-stats/)Good set of analysis ideas specifically for Craft Breweries
-* [RateBeer](https://www.ratebeer.com/breweries/) 
+* [RateBeer](https://www.ratebeer.com/breweries/): If we can scrape all the breweries from every state in USA, this should be a great visualization. We can also have a hover feature for every state showing some insightful data.
