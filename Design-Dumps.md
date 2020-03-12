@@ -1,6 +1,6 @@
 # Preliminary Design Ideas: 
 * [Hand-drawn design ideas](https://drive.google.com/open?id=1zw-spEye8_-Hl0BzSyXu5qJPGzcuyogm)
-* [More design dumps](https://drive.google.com/drive/folders/10BqZ1-I5lKf4Sl3DVLuoW3R8EfxcuoQ3)
+* [More design dumps](https://drive.google.com/file/d/1FFBnVNLZULeU26v3HAjOTbC12dy1uYB1/view?usp=sharing)
 
 ## Web-App Design:
 * [Hover Image CSS](https://www.w3schools.com/howto/howto_css_zoom_hover.asp)
