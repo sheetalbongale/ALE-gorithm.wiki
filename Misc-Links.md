@@ -9,7 +9,7 @@ This tasting sheet is really cool with a lot of tasting details. This might be h
 Looks like beer categories (IPA, lager, Imperial stout) have an American version and a European version.  Did we want to highlight how these differ or lump all styles of beer together regardless of country? *just a thought!*
 
 *** 
-Top cities for number of breweries:
+**Top cities for number of breweries:**
 
 Bangkok (130)
 Chicago (99)
